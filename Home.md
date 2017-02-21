@@ -1,10 +1,10 @@
 # Deepleaning Lab
 ## 文章
-### 构建深度学习世界观
-### 构建tensorflow世界观
+1. 构建深度学习世界观
+2. 构建tensorflow世界观
 
 ## 代码
-### Tensorflow exaples
-### Keras examples
+1. Tensorflow exaples
+2. Keras examples
 
 ## 实战项目
