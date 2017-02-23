@@ -1,10 +1,11 @@
 # Deepleaning Lab
-## 文章
+
+## 世界观(Essence)
 1. 构建深度学习世界观
 2. 构建tensorflow世界观
 
-## 代码
-1. Tensorflow examples
-2. Keras examples
+## 方法论(Methodology)
 
-## 实战项目
+## 践行(Practice)
+### examples
+### projects
