@@ -7,5 +7,5 @@
 ## 方法论(Methodology)
 
 ## 践行(Practice)
-### examples
-### projects
+- ### examples
+- ### projects
